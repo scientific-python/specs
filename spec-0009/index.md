@@ -93,6 +93,7 @@ projects. We'll mention them here for reference:
     council, technical operation committee, board of directors, etc. This
     model might be helpful for projects that need a sponsoring foundation,
     and projects for which establishing electoral mechanisms is challenging.
+  - Minimum Viable Governance (MVG) model template → https://github.com/github/MVG
 - Electoral
   - The community elects the leadership or decision-making
     body. This model aims to ensure that those who guide the project's
