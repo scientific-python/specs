@@ -19,6 +19,7 @@ endorsed-by:
   - mne-python
   - networkx
   - numpy
+  - pysal
   - scikit-image
   - scipy
   - xarray
