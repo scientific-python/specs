@@ -9,6 +9,7 @@ author:
   - "Lars Grüter <lagru@mailbox.org>"
 endorsed-by:
   - ipython
+  - mne-python
   - networkx
   - numpy
   - pysal
