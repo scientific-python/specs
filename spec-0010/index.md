@@ -70,9 +70,9 @@ To indicate adoption of multiple SPECs with one badge, see [this](../purpose-and
 
 ### Terminology
 
-*Release notes* are a human-curated account of the notable changes in a release,
+_Release notes_ are a human-curated account of the notable changes in a release,
 written primarily for users of the library. Projects may also call these a
-*changelog*, *what's new*, or *history*.
+_changelog_, _what's new_, or _history_.
 
 A mechanically generated list of commits or pull requests can complement release
 notes but does not replace them unless it is curated to meet the same user-facing purpose.
