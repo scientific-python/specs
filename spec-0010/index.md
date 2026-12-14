@@ -4,6 +4,10 @@ number: 10
 date: 2024-06-03
 author:
   - "Inessa Pawson <inessapawson@gmail.com>"
+  - "P. L. Lim <2090236+pllim@users.noreply.github.com>"
+  - "Stéfan van der Walt <stefanv@berkeley.edu>"
+  - "Brigitta Sipőcz <brigitta.sipocz@gmail.com>"
+  - "Lars Grüter <lagru@mailbox.org>"
 is-draft: true
 endorsed-by:
 ---
