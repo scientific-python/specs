@@ -70,9 +70,9 @@ To indicate adoption of multiple SPECs with one badge, see [this](../purpose-and
 
 ### Terminology
 
-_Release notes_ are a human-curated account of the notable changes in a release,
+*Release notes* are a human-curated account of the notable changes in a release,
 written primarily for users of the library. Projects may also call these a
-_changelog_, _what's new_, or _history_.
+*changelog*, *what's new*, or *history*.
 
 A mechanically generated list of commits or pull requests can complement release
 notes but does not replace them unless it is curated to meet the same user-facing purpose.
@@ -123,15 +123,27 @@ See [NumPy PR #22456](https://github.com/numpy/numpy/pull/22456) and the
 
 ### Workflow
 
-Projects should choose a collection process that fits their development workflow.
-Writing a note when the change is made and reviewing it alongside the contribution
-is encouraged, but notes may also be collected in a shared document, a wiki, or
-through another documented process.
+Projects should choose a collection process that fits their development workflow
+and minimizes additional work for contributors and maintainers, particularly
+for those unfamiliar with the project's conventions. Writing a note when the
+change is made and reviewing it alongside the contribution is encouraged, but
+notes may also be collected through another documented process.
 
-Pull request templates, labels, review checklists, or CI checks can help projects
-track changes that need a note and record deliberate exceptions.
-Tools such as [towncrier](https://towncrier.readthedocs.io/) and
-[changelist](https://github.com/scientific-python/changelist) can help assemble notes.
+Individual release note fragments keep entries under version control and can
+reduce merge conflicts compared with editing a shared release notes file.
+Collecting notes from pull request titles or descriptions avoids adding separate
+files and allows entries to be edited independently of the code. Shared documents
+and wikis are also viable approaches. When choosing a workflow, consider contributor
+effort, maintenance overhead, and reliance on external services, including how
+release note entries can be preserved if the project changes hosting platforms.
+
+Tools such as [towncrier](https://towncrier.readthedocs.io/),
+[changelist](https://github.com/scientific-python/changelist), and
+[Release Drafter](https://github.com/release-drafter/release-drafter) support different
+approaches to collecting and assembling release notes. Pull request templates,
+labels, review checklists, or CI checks can help projects track changes that need
+a note and record deliberate exceptions. Provide contributors with clear guidance
+on when an entry is needed and how to write one.
 
 Automation, including AI-assisted drafting, can reduce the work involved in
 preparing release notes. The published content should be reviewed by contributors
@@ -150,7 +162,11 @@ separately is a project decision.
 ### Publishing
 
 Prefer publishing release notes as part of the project's documentation, where they
-can be searched, linked to, and maintained alongside historical releases.
+can be searched, linked to, and maintained alongside historical releases. A release
+page on a hosting platform can also serve as the canonical location, provided the
+notes remain publicly accessible and have stable links.
+
+Make release notes available when the corresponding release is published.
 Identify the version and release date, and clarify the release type if it is not
 apparent from the version number. Where releases share a page or an index, present
 newer releases first. Give each release a stable link target.
@@ -177,8 +193,8 @@ from the release announcement where possible.
 - [Scientific Python Tools & Services](https://tools.scientific-python.org)
   lists tools for release notes, including
   [changelist](https://github.com/scientific-python/changelist), which assembles
-  them from pull requests, and two GitHub Actions that check each pull request
-  for a release note entry:
+  them from pull requests, and 2 GitHub Actions that help enforce release note
+  requirements in pull requests:
   [action-towncrier-changelog](https://github.com/scientific-python/action-towncrier-changelog)
   for towncrier fragment files and
   [action-check-changelogfile](https://github.com/scientific-python/action-check-changelogfile)
