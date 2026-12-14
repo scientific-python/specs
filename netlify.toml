@@ -14,9 +14,9 @@
      tar -xf ${DART_SASS_TARBALL} && \
      rm ${DART_SASS_TARBALL}) && \
     export PATH=/tmp/dart-sass:$PATH && \
-    export PREVIEW_DEST="../build" && \
+    export PREVIEW_DEST="/tmp/build" && \
     make preview-build && \
-    mv ../build/public . \
+    mv /tmp/build/public . \
     """
 
 [[plugins]]
