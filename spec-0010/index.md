@@ -4,7 +4,7 @@ number: 10
 date: 2024-06-03
 author:
   - "Inessa Pawson <inessapawson@gmail.com>"
-  - "P. L. Lim <2090236+pllim@users.noreply.github.com>"
+  - "P. L. Lim <lim@stsci.edu>"
   - "Stéfan van der Walt <stefanv@berkeley.edu>"
   - "Brigitta Sipőcz <brigitta.sipocz@gmail.com>"
   - "Lars Grüter <lagru@mailbox.org>"
@@ -14,10 +14,9 @@ endorsed-by:
 
 ## Description
 
-Release notes help users understand what a new version of a library means for them:
-what they can now do, what they need to change, and what has been fixed.
-A list of merged pull requests or commits may not provide the context users need to
-understand how changes affect them.
+Release notes help users understand what a new version of a library means for them
+by describing new features, changes that may affect their code, bug fixes, etc.
+By itself, a list of merged pull requests or commits does not always provide sufficient information.
 
 This SPEC recommends that projects in the scientific Python ecosystem:
 
@@ -81,7 +80,7 @@ notes but does not replace them unless it is curated to meet the same user-facin
 
 Release notes should describe changes users are likely to notice or need to act on:
 new features, significant performance changes, bug fixes, security fixes,
-deprecations, removals, substantial documentation improvements, such as new tutorials
+deprecations, removals, substantial documentation improvements such as new tutorials
 or user guides, changes to behavior, dependencies, build requirements,
 or supported platforms and Python versions. For scientific libraries, this also
 includes changes to numerical results (including results obtained with a fixed
@@ -129,8 +128,8 @@ for those unfamiliar with the project's conventions. Writing a note when the
 change is made and reviewing it alongside the contribution is encouraged, but
 notes may also be collected through another documented process.
 
-Individual release note fragments keep entries under version control and can
-reduce merge conflicts compared with editing a shared release notes file.
+One mechanism is to keep individual release note fragments under version control, which can
+reduce merge conflicts compared to editing a shared release notes file.
 Collecting notes from pull request titles or descriptions avoids adding separate
 files and allows entries to be edited independently of the code. Shared documents
 and wikis are also viable approaches. When choosing a workflow, consider contributor
