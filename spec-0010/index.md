@@ -89,9 +89,7 @@ deprecations, removals, substantial documentation improvements such as new tutor
 or user guides, changes to behavior, dependencies, build requirements,
 or supported platforms and Python versions. For scientific libraries, this also
 includes changes to numerical results (including results obtained with a fixed
-random seed), application binary interfaces (ABIs), and data formats. Identify
-security fixes by their advisory identifier, such as a CVE or GitHub Security
-Advisory (GHSA) ID, where one exists.
+random seed), application binary interfaces (ABIs), and data formats.
 
 Release notes may provide a comprehensive account of changes or focus on those
 most relevant to users. Projects should balance the level of detail against the
