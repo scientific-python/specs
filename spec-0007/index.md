@@ -8,6 +8,7 @@ author:
   - "Pamphile Roy <roy.pamphile@gmail.com>"
   - "Matt Haberland <mhaberla@calpoly.edu>"
 endorsed-by:
+  - astropy
   - ipython
   - mne-python
   - networkx
