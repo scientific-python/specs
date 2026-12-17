@@ -8,6 +8,7 @@ author:
   - "Pamphile Roy <roy.pamphile@gmail.com>"
   - "Lars Grüter <lagru@mailbox.org>"
 endorsed-by:
+  - astropy
   - ipython
   - mne-python
   - networkx
