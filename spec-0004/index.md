@@ -11,6 +11,7 @@ author:
   - "Olivier Grisel <olivier.grisel@ensta.org>"
   - "Tim Head <betatim@gmail.com>"
 endorsed-by:
+  - astriopy
   - ipython
   - matplotlib
   - mne-python
