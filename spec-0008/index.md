@@ -11,6 +11,7 @@ author:
   - "Henry Schreiner <HenrySchreinerIII@gmail.com>"
   - "Jarrod Millman <millman@berkeley.edu>"
 endorsed-by:
+  - astropy
   - mne-python
   - networkx
   - numpy
