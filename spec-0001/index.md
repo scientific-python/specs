@@ -8,6 +8,7 @@ author:
   - "Dan Schult <dschult@colgate.edu>"
   - "Jarrod Millman <millman@berkeley.edu>"
 endorsed-by:
+  - astropy
   - ipython
   - networkx
   - pysal
