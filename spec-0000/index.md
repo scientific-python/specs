@@ -14,6 +14,7 @@ author:
   - "Stéfan van der Walt <stefanv@berkeley.edu>"
   - "Thomas A Caswell <tcaswell@gmail.com>"
 endorsed-by:
+  - astropy
   - ipython
   - matplotlib
   - mne-python
