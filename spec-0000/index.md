@@ -93,8 +93,7 @@ The situation has since improved due to improved installations via binary wheels
 
 ### Drop Schedule
 
-Below is an auto generated schedule with recommended dates for dropping support. We suggest that the next release in a given quarter is
-considered as the one removing support for a given item.
+The schedule below groups recommended drop dates by calendar quarter. Each entry’s support window ends on its individual drop date, shown in the support window chart above. To follow the full support window, drop the version in your first release on or after that date. For example, if the window ends in September, a July release is still within the support window even though both dates are in the same quarter.
 
 You may want to delay the removal of support of an older Python version until your package fully works on the newly released Python, thus keeping the number of supported minor versions of Python the same for your package.
 
